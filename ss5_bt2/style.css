@@ -1,0 +1,15 @@
+ul{
+    list-style: none;
+}
+li{
+    background-color: darkgrey;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+    width: 200px;
+    height: 50px;
+}
+li:hover{
+    background-color: black;
+    color: aliceblue;
+}
